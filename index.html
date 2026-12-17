@@ -8,15 +8,31 @@ dialog{margin:0;padding:0;max-width:none;max-height:none;width:100%;height:100%;
 @media(max-width:800px){.intro,.cards,.layout,#about{grid-template-columns:1fr}.intro{padding:46px 0 30px;gap:30px}.intro p{margin-bottom:20px}.hero{max-width:540px;margin:auto}h1{font-size:17vw}nav{height:70px;gap:16px}.pill{padding:11px 15px;font-size:14px}.wall{grid-template-columns:repeat(2,1fr)}.layout{gap:0}.note{padding:10px 0 22px}.note p{font-size:16px}.bar b{display:none}.stage{height:55vw;min-height:200px}.stage:has(.vertical){height:62vh}.inside{padding:30px 0}.inside>p{font-size:17px}.controls{font-size:13px}.wall img{height:30vw}.card .row{gap:6px}small{font-size:10px}.row small{letter-spacing:.6px}main>.row{margin-top:46px}.bar{gap:6px}.filters button{padding:8px 10px}#viewer .row{font-size:13px}.round{height:36px;width:36px}}
 #journey{margin-top:88px;background:#2c202f;color:#fff8ef;padding:clamp(22px,4vw,64px);border-radius:24px}#journey i,#journey small,.steps span{color:#ffc5ac}#journey h2{margin:12px 0 38px}.process{display:grid;grid-template-columns:37% 59%;gap:4%;align-items:center}.steps button{width:100%;text-align:left;border-top:1px solid #ffffff36;padding:16px 0;font-size:clamp(18px,1.6vw,26px);font-weight:bold}.steps span{font:14px dm;margin-right:14px}.steps button:after{content:'+';float:right}.steps button[aria-expanded=true]:after{content:'−'}.steps p{padding:0 5% 22px 0;color:#eadfe7;font-size:16px}.proof{background:#f7e5d6;color:#302132;border-radius:14px;padding:5%;display:grid;align-content:center;min-height:300px}.proof img,.proof svg{width:100%;display:block;border-radius:7px;box-shadow:0 9px 25px #421e3020}.proof strong{font-size:clamp(24px,3vw,44px);line-height:1.14;letter-spacing:-.04em;padding:12% 2%;display:block}.proof div{font-size:14px;margin-top:16px}.proof button{text-align:left}.proof button:hover{opacity:1}
 @media(max-width:800px){.process{display:block}.proof{margin-top:16px;min-height:0}nav{gap:10px;font-size:14px}nav .pill{padding:9px;font-size:13px}#journey{margin-top:50px}}
+
+.readcase{display:inline-flex;align-items:center;margin-top:18px;padding:10px 18px;background:#302234;color:#fff8ef;border-radius:30px;font:bold 15px dm}
+.studyLead{margin:35px 0 10px;padding:clamp(24px,4vw,65px);border-radius:20px;background:var(--tone);color:white}
+.studyLead h3{font-size:clamp(34px,4.8vw,75px);max-width:920px;margin:18px 0 26px}
+.studyLead p{max-width:760px;font-size:clamp(17px,1.45vw,22px)}
+.chapter{border-bottom:1px solid #cfcac4;padding:clamp(32px,5vw,80px) 0}
+.chapter small,.finish small{color:var(--tone)}
+.chapter h3,.finish h3{font-size:clamp(28px,3.2vw,48px);margin:12px 0 20px}
+.chapter p,.finish p{font-size:clamp(17px,1.38vw,21px);max-width:820px;color:#514b50}
+.exhibits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:32px}
+.exhibits button{text-align:left;font:bold 15px dm;cursor:zoom-in}
+.exhibits button:only-child{grid-column:1/-1;width:100%;max-width:1100px;margin:auto}
+.exhibits span{display:grid;place-items:center;background:var(--bg);aspect-ratio:1.72;border-radius:14px;margin-bottom:14px;padding:5%}
+.exhibits img{width:100%;max-height:100%;object-fit:contain;border-radius:5px;box-shadow:0 10px 24px #0002}
+.finish{padding:45px 0;margin-bottom:28px;border-bottom:1px solid #cfcac4}.finish button{margin:24px 12px 0 0}
+@media(max-width:800px){.exhibits{grid-template-columns:1fr}.bar.row{font-size:13px}.bar .filters button{font-size:12px;padding:8px}.bar.row{padding-inline:3%}.studyLead{margin-top:22px}}
 </style>
 <header id=top><nav><b>am.</b><a href="#work">Work</a><a href="#journey">Process</a><a href="#about">About</a><a class="pill light" href="#contact">Contact ↗</a></nav>
 <div class=intro><div><small>Product designer &nbsp; / &nbsp; Amritsar, India</small><h1>Anjali<br><i>Mahajan</i></h1><p>I design software for the people running teams, applying to university and exploring art on their phones.</p><a class="pill light" href="#work">Explore my work ↓</a></div><button class=hero onclick="openCase(0)" aria-label="Open SOC Workflow"><img data-id=1 alt="Ticket board"><img data-id=20 alt="SOC Workflow sign-in"><span class=stamp>↗</span></button></div></header>
 <main id=work><div class=row><h2>Selected <i>work</i></h2><small id=total></small></div><div class=cards></div>
-<section id=journey><small>Inside SOC Workflow &nbsp; / &nbsp; 4–5 months</small><h2>My design <i>journey</i></h2><div class=process><div class=steps></div><div class=proof aria-live=polite></div></div></section>
+<section id=journey><small>How I work</small><h2>My design <i>journey</i></h2><p style="max-width:680px;margin:-12px 0 36px;color:#eadfe7">I start with what someone needs to do. These six steps guide my work, and I revisit earlier decisions when feedback changes my understanding.</p><div class=process><div class=steps></div><div class=proof aria-live=polite></div></div></section>
 <section id=about><h2>About <i>me</i></h2><p>I'm a UI/UX designer with 3+ years of experience in web and mobile design. At School of Coding & AI, I work with department managers to understand everyday tasks, then turn those conversations into user flows, interactive Figma prototypes and detailed screen states for developers.</p></section></main>
 <footer id=contact><a href="mailto:mahajananjali7794@gmail.com">mahajananjali7794@gmail.com ↗</a><a href="#top">Back to top ↑</a></footer>
-<dialog id=detail aria-label="Case study"><div class="bar row"><button onclick="detail.close()">← Work</button><b id=nameplate></b><div class=filters><button onclick="jump(0)">Story</button><button onclick="jump(1)" id=all></button></div><button onclick="openCase((j+1)%4)">Next →</button></div>
-<div class=inside><small id=meta></small><h2 id=name></h2><p id=brief></p><div class=tabs></div><div class=layout><div class=note></div><div><button class=stage onclick="view(k)" aria-label="Enlarge current design"></button><div class=controls></div><div class=thumbs></div></div><h3 class=archive>Screen gallery</h3><div class=wall></div><button class=pill id=next onclick="openCase((j+1)%4)"></button></div></dialog>
+<dialog id=detail aria-label="Case study"><div class="bar row"><button onclick="detail.close()">← Work</button><b id=nameplate></b><div class=filters><button id=storylink onclick="jump(0)">Story</button><button onclick="jump(1)" id=all></button></div><button onclick="openCase((j+1)%4)">Next →</button></div>
+<div class=inside><small id=meta></small><h2 id=name></h2><p id=brief></p><article id=study></article><div class=tabs></div><div class=layout><div class=note></div><div><button class=stage onclick="view(k)" aria-label="Enlarge current design"></button><div class=controls></div><div class=thumbs></div></div><h3 class=archive>Screen gallery</h3><div class=wall></div><button class=pill id=next onclick="openCase((j+1)%4)"></button></div></dialog>
 <dialog id=viewer aria-label="Presentation"><div class=row><b id=caption></b><button class="pill light" onclick="viewer.close()">Close ×</button></div><div id=pane onclick="this.classList.toggle('big')"></div><div class=row><button class=round aria-label=Previous onclick="step(-1)">←</button><span id=count></span><button class=round aria-label=Next onclick="step(1)">→</button><button onclick="pane.classList.toggle('big')">Zoom ±</button></div></dialog>
 <script>const projects=[
 ['SOC Workflow','Enterprise operations','Live','Sole UI/UX designer','4–5 months','A shared workspace for HR, finance and project teams.','I worked with two developers and a manager to redesign the platform alongside other projects. In meetings with department managers, I mapped where responsibilities changed hands. Three questions shaped the work. Which project needs attention? Who reviews a hiring request next? Who belongs to a team?',
@@ -55,11 +71,11 @@ const screens=projects.map(p=>p.slice(7).flatMap((s,t)=>s[3].split('|').map(x=>[
 const unique=a=>a.filter(([id],i)=>a.findIndex(x=>x[0]==id)==i)
 const img=([id,txt])=>'<img class="'+([8,9,10,28,29,30,31,32,33,34,35].includes(+id)?'vertical':'wide')+'" alt="'+txt+'" src="'+url(id)+'">'
 $('#total').textContent='4 projects / '+screens.reduce((n,a)=>n+unique(a).length,0)+' screens'
-$('.cards').innerHTML=projects.map((p,i)=>'<button class=card onclick="openCase('+i+')"><div class="cover c'+i+'" style="--bg:'+bg[i]+'"><span>'+unique(screens[i]).length+' screens ↗</span>'+covers[i].map(id=>img([id,''])).join('')+'</div><div class=row><b>'+p[0]+' ↗</b><small>'+p[2]+'</small></div><p>'+p[5]+'</p></button>').join('')
+$('.cards').innerHTML=projects.map((p,i)=>'<div><button class=card onclick="openCase('+i+')"><div class="cover c'+i+'" style="--bg:'+bg[i]+'"><span>'+unique(screens[i]).length+' screens ↗</span>'+covers[i].map(id=>img([id,''])).join('')+'</div><div class=row><b>'+p[0]+' ↗</b><small>'+p[2]+'</small></div><p>'+p[5]+'</p></button>'+([0,3].includes(i)?'<a class=readcase href="#'+(i===0?'soc-workflow':'soc-aep')+'">Read case study ↗</a>':'')+'</div>').join('')
 let j=0,k=0,list=[]
-function openCase(n){j=n;let p=projects[j];list=screens[j];detail.style.setProperty('--bg',bg[j]);$('#nameplate').textContent=$('#name').textContent=p[0];$('#meta').textContent=p.slice(1,5).join(' · ');$('#brief').textContent=p[6];$('#all').textContent='Gallery ('+unique(list).length+')';$('#next').textContent='Next project · '+projects[(j+1)%4][0]+' →'
+function openCase(n){if(detail.open&&['#soc-workflow','#soc-aep'].includes(location.hash))history.replaceState(null,'',location.pathname+location.search+({0:'#soc-workflow',3:'#soc-aep'}[n]||''));j=n;let p=projects[j];list=screens[j];detail.style.setProperty('--bg',bg[j]);$('#nameplate').textContent=$('#name').textContent=p[0];$('#meta').textContent=p.slice(1,5).join(' · ');$('#brief').textContent=p[6];$('#all').textContent='Gallery ('+unique(list).length+')';$('#next').textContent='Next project · '+projects[(j+1)%4][0]+' →'
 $('.wall').innerHTML=unique(list).map(a=>'<button onclick="view('+list.indexOf(a)+')">'+img(a)+a[1]+'</button>').join('')
-if(!detail.open)detail.showModal();pick(0);jump(0)}
+renderStudy(n);if(!detail.open)detail.showModal();pick(0);jump(0)}
 function jump(g){detail.scrollTop=g?$('.archive').offsetTop-85:0}
 function pick(i){k=i;let a=list[k],t=a[2],p=projects[j],s=p[7+t]
 $('.tabs').innerHTML=p.slice(7).map((v,n)=>'<button class="'+(t==n?'on':'')+'" onclick="pick('+list.findIndex(x=>x[2]==n)+')">'+v[0]+'</button>').join('')
@@ -72,20 +88,53 @@ function view(i){pick(i);pane.className='';pane.innerHTML=img(list[k]);$('#capti
 function step(d){let i=(k+d+list.length)%list.length;viewer.open?view(i):pick(i)}
 document.addEventListener('keydown',e=>{if(detail.open&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();step(e.key=='ArrowLeft'?-1:1)}})
 const phases=[
-["Research","I spoke with department managers about how work moves between teams. For hiring, I focused on the handoff between the person requesting a role and the person approving it.","","A question that guided my research"],
-["Map the flow","I mapped the information a manager needs to provide before submitting a job request. I gave the final review its own step so the requester could check the details together.","p207","Reviewing a job request before submission"],
-["Wireframe","I use wireframes to decide what needs to stay visible. Here, the cost summary sits beside the financial inputs so a manager can compare figures while filling in the form.","wire","Reconstructed wireframe based on my financial details screen"],
-["Prototype","In Figma, I connected the steps of the request. I wanted managers to see where they were in the form and how much information was still left to enter.","p204","Financial details with the cost summary in context"],
-["Review and refine","My manager liked the flow and wanted a more professional look. I kept the structure of the Jobs dashboard and explored how colour could draw attention to open queries and the main action.","p202","First iteration of the Jobs dashboard"],
-["Handoff","I worked with two developers on the redesign. I documented screen states and carried the muted blue palette through the shared controls, from sign-in to recruitment.","21","Latest Jobs dashboard · SOC Workflow is live"]]
-const wire='<svg viewBox="0 0 600 350" role="img" aria-label="Form layout with progress steps, financial inputs and cost summary"><rect width="600" height="350" fill="#fff"/><g fill="#eee"><rect width="94" height="350"/><rect x="119" y="62" width="456" height="32"/><rect x="405" y="118" width="170" height="147"/></g><g fill="#444" font-size="13"><text x="120" y="40" font-size="18">Job request</text><text x="130" y="83">Role     /     Financial details     /     Recruitment     /     Details     /     Review</text><text x="420" y="145">Cost summary</text><text x="120" y="137">Financial details</text></g><path d="M16 36h60M16 75h47M16 103h54M16 131h42M420 169h137M420 194h137M420 232h137" stroke="#bbb" stroke-width="7"/><path d="M120 155h260v34H120zM120 209h260v34H120zM120 263h260v34H120z" fill="none" stroke="#aaa"/><rect x="496" y="299" width="79" height="30" rx="5" fill="#555"/><text x="521" y="319" fill="white" font-size="13">Next</text></svg>'
+['Research','I ask people to walk me through a task they do today. I listen for workarounds, moments of hesitation and what they consider a successful outcome.','What happened the last time you tried?','A question I use to uncover real behaviour'],
+['Map the flow','I sketch the path from the first action to the goal. Then I look for decisions, missing information and places where someone might need to go back.','Where could someone get stuck?','User flow'],
+['Wireframe','I start in grayscale to decide what deserves attention first. I try different layouts and check whether the main action is easy to find before adding colour.','What should stand out first?','Low-fidelity layout'],
+['Design and prototype','I define type, spacing and reusable components, then connect the screens in Figma. I include error and success states so I can walk through the whole interaction.','What happens after a tap?','Interaction states'],
+['Test and refine','I give someone a task and watch where they pause without telling them what to click. I use those moments to revise the wording, layout or sequence and try again.','What did you expect to happen?','A follow-up question after an unexpected result'],
+['Handoff and review','I share component states, responsive layouts and interaction notes with developers. I review the build on different screen sizes and flag gaps in readability, spacing and behaviour.','Does the build match the intended experience?','Design review']
+]
 function phase(n){
 document.querySelectorAll('.steps button').forEach((b,i)=>{b.setAttribute('aria-expanded',i===n);b.nextElementSibling.hidden=i!==n})
-let [,,id,label]=phases[n]
-$('.proof').innerHTML=(!id?'<strong>Once a manager submits a hiring request, how can they tell who reviews it next?</strong>':id==='wire'?wire:'<button onclick="openCase(0);view(list.findIndex(x=>x[0]===&quot;'+id+'&quot;))"><img alt="'+label+'" src="'+url(id)+'"></button>')+'<div>'+label+(id&&id!=='wire'?' &nbsp; ↗':'')+'</div>'
+const [,,q,label]=phases[n]
+const tags=[[],['Start','Choose','Finish'],[],['Ready','Saving…','Saved'],[],['Mobile','Tablet','Desktop']][n]
+const diagram=tags.length?tags.map((v,i)=>'<rect x="'+(10+i*202)+'" y="43" width="174" height="80" rx="16" fill="'+(i===2?'#382439':'#fffaf5')+'"/><text x="'+(97+i*202)+'" y="91" text-anchor="middle" font-size="24" fill="'+(i===2?'white':'#382439')+'">'+v+'</text>').join(''):'<rect x="70" y="4" width="460" height="155" rx="12" fill="white"/><path d="M98 35h160 M98 64h396 M98 85h325" stroke="#c9c5c4" stroke-width="11"/><rect x="98" y="107" width="118" height="32" rx="8" fill="#433c43"/>'
+$('.proof').innerHTML='<small style="color:#734032">0'+(n+1)+' / '+label+'</small><strong style="padding:8% 0">'+q+'</strong>'+([0,4].includes(n)?'':'<svg style="box-shadow:none" viewBox="0 0 600 170" aria-hidden="true">'+diagram+'</svg>')
 }
 $('.steps').innerHTML=phases.map(([a,b],i)=>'<button aria-controls="phase'+i+'" onclick="phase('+i+')"><span>0'+(i+1)+'</span>'+a+'</button><p id="phase'+i+'">'+b+'</p>').join('')
 phase(0)
+const studies={
+0:['#304d6b','Who owns the next step?', 'A hiring request passes through several hands before a job goes live. I used that journey to organise what each person needs to see, from the manager estimating costs to the recruiter tracking applicants.',[
+['Research','Following the handoffs','I spoke with department managers about how work moved between teams. One recurring design question was how to show the difference between progress and urgency. On the project list, I separated status from the deadline so an active project could also show that it was overdue.',[['0','Project list · status and deadlines'],['1','Ticket board · the deadline stays visible']]],
+['Flow and wireframes','Putting the cost beside the decision','I broke the hiring request into role details, finances, recruitment, additional requirements and review. When planning the financial step, I put the summary beside the inputs so managers could check the cost while filling in the form.',[['p203','Step 1 · define the role'],['p204','Step 2 · review the cost']]],
+['Prototype','What happens after submission?','In Figma, I connected the form steps and added a review screen before submission. After submission, the request timeline shows the approval sequence. The published role gives recruiters a different view, centred on candidates.',[['p207','Final check before submission'],['2','Approval timeline']]],
+['Feedback','One dashboard, two visual directions','My manager liked the revised flow and asked for a more professional visual style. I kept the main tasks in place and moved from purple accents to a muted blue. Compare the treatment of pending queries and the primary action.',[['p202','My first iteration'],['21','Latest Jobs dashboard']]],
+['Shared patterns','A common starting point for every team','Employees enter the same workspace for HR, finance and project tasks. I used the left panel to explain what they could access and grouped sign-in and password recovery on the right.',[['20','SOC Workflow · sign-in']]]
+],'From design to a live workspace','I worked with two developers and a manager over four to five months. During handoff I documented shared controls and screen states, including how an empty department chart changes when a manager assigns the first employee. The product is live. Earlier explorations remain in the gallery for comparison.'],
+3:['#125d57','What needs attention today?', 'The existing Alternative Education Provision portal made routine work hard to scan. I spent a month redesigning the path from signing in to spotting a student who still needed a class or an active account.',[
+['Interface review','A clearer route into the portal','The original login placed the form over a multicolour gradient. Its faint button label made the main action easy to miss. I moved the form onto white, paired the password field with recovery and added instructions for anyone without an account.',[['12','Before · live sign-in'],['14','Proposed · dedicated sign-in panel']]],
+['Information hierarchy','Giving staff a reason to open a record','The live dashboard showed totals above a student ranking that could be empty. I kept the totals, added class capacity and placed students awaiting activation or missing a class in a dedicated section. Staff can see the reason for follow-up alongside the count.',[['13','Before · totals and rankings'],['15','Proposed · needs attention and upcoming exams']]],
+['Student onboarding','Whose information comes next?','I split the invitation into student details, guardian details and emergency support. The step indicator names all three stages. Optional fields are labelled, and the student number field explains what happens if it stays blank.',[['16','Proposed · first step of the student invitation']]],
+['Class planning','Connecting subjects to the school week','Staff planning a class need to know who teaches a subject and when it runs. I paired subjects with teachers on the curriculum cards and grouped the teacher, room and time within each timetable entry.',[['17','Proposed · curriculum by subject'],['37','Proposed · weekly timetable']]]
+],'What I would validate next','The original portal is live and the redesign is in progress. I would ask school staff to find a student awaiting activation and complete an invitation without guidance. I would also check readability at 100% zoom, keyboard navigation and colour contrast before release.']
+}
+function renderStudy(n){
+ const a=studies[n],root=$('#study')
+ $('#storylink').textContent=a?'Case study':'Story'
+ root.innerHTML=''
+ if(!a)return
+ root.style.setProperty('--tone',a[0])
+ root.innerHTML='<div class=studyLead><small>Case study &nbsp; / &nbsp; '+projects[n][0]+'</small><h3>'+a[1]+'</h3><p>'+a[2]+'</p></div>'+a[3].map(([tag,title,body,photos],i)=>'<section class=chapter><small>0'+(i+1)+' &nbsp; / &nbsp; '+tag+'</small><h3>'+title+'</h3><p>'+body+'</p><div class=exhibits>'+photos.map(([id,cap])=>'<button onclick="view('+list.findIndex(x=>x[0]===id)+')"><span><img loading=lazy alt="" src="'+url(id)+'"></span>'+cap+' ↗</button>').join('')+'</div></section>').join('')+'<section class=finish><small>Project status</small><h3>'+a[4]+'</h3><p>'+a[5]+'</p><button class=pill onclick="jump(1)">View all '+unique(list).length+' screens ↓</button><button class=pill onclick="openCase('+(n===0?3:0)+')">Read '+(n===0?'SOC AEP':'SOC Workflow')+' ↗</button></section>'
+}
+function routeStudy(){
+ const idx={'#soc-workflow':0,'#soc-aep':3}[location.hash]
+ if(idx!==undefined)openCase(idx)
+ else if(detail.open){if(viewer.open)viewer.close();detail.close()}
+}
+window.addEventListener('hashchange',routeStudy)
+detail.addEventListener('close',()=>{if(['#soc-workflow','#soc-aep'].includes(location.hash))history.replaceState(null,'',location.pathname+location.search)})
+routeStudy()
 </script></html>
 <!--Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
 
